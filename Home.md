@@ -1,4 +1,4 @@
-Welcome to the Git-commands wiki!
+
 **To push into github repo**
 
 Enter into directory on you local system
